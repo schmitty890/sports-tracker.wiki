@@ -9,3 +9,5 @@ install [mongodb](https://docs.mongodb.com/manual/installation/)
 ensure mongodb is running with the command `mongod`
 
 run `npm start` to launch the application on `localhost:8080`
+
+`app.js` is the main starting point in our application

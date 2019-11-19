@@ -11,3 +11,7 @@ ensure mongodb is running with the command `mongod`
 run `npm start` to launch the application on `localhost:8080`
 
 `app.js` is the main starting point in our application
+
+CSS Framework
+
+we are using bootstrap version 4.3.1 as shown [here](https://getbootstrap.com/docs/4.3/getting-started/introduction/)

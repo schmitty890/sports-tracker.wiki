@@ -49,7 +49,7 @@ We will use the above strategy, as we don't plan on making `release` branches fo
 
   3.4 On the right hand side, add reviewers to review your pull request. Then click "Create Pull Request"
 
-  3.5 Once your pull request is approved and merged, it will be 🙌built out into master🙌 during the next build to production. (TODO: determine when we want builds to maste branch to happen ❓)
+  3.5 Once your pull request is approved and merged, it will be 🙌built out into master🙌 during the next build to production. (TODO: determine when we want builds to master branch to happen ❓)
 ```
 
 
